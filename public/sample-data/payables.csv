@@ -1,0 +1,6 @@
+supplier,dueDate,amount,status
+Supplier A,2026-08-28,150000,Due
+Supplier B,2026-08-29,200000,Due
+Supplier C,2026-08-30,180000,Due
+Supplier D,2026-08-31,90000,Due
+Supplier E,2026-09-02,220000,Due

@@ -1,0 +1,6 @@
+customer,dueDate,amount,status
+ABC Ltd,2026-08-28,200000,Expected
+XYZ Ltd,2026-08-29,150000,Expected
+PQR Ltd,2026-08-30,80000,Delayed
+LMN Ltd,2026-09-01,120000,Expected
+DEF Ltd,2026-09-03,250000,Expected
